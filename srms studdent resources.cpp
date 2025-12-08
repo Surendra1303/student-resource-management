@@ -306,3 +306,4 @@ void deleteStudent() {
         remove("temp.txt");
     }
 }
+
